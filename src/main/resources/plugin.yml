@@ -1,0 +1,8 @@
+name: XPBallCollector
+version: '${version}'
+
+main: sudark.mc.xPBallCollector.XPBallCollector
+api-version: '26.1.2'
+load: POSTWORLD
+
+authors: [ Sudark ]
